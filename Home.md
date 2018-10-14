@@ -1,4 +1,3 @@
-# Wiki for Computer Networks course project
 ## Implementation of Non-Linear Random Early Detection(NLRED) in FreeBSD 
 ## Weekly Progress 
 ### Week 1 (September 15-21, 2018)
