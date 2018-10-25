@@ -12,3 +12,4 @@
 * Met our mentor Leslie Monis and discussed the project with him.
 * Completely set up a Github Repository for this Project.
 * Read RFC 7567 on Active Queue Management.
+* Studied the ns-3 code for NLRED.
