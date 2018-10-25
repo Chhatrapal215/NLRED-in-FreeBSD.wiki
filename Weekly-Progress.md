@@ -1,4 +1,3 @@
-## Weekly Progress 
 ### Week 1 (September 15-21, 2018)
 * NLRED Assignment was allotted to us.
 * Read a little about FreeBSD.
