@@ -13,7 +13,7 @@
 *  In Gentle RED the packet dropping probability increases linearly from max_p to 1 when avg increases from max_th to
 2max_th.
 ## ARED 
-* In Adaptive RED, the max_p value is adjusted according to the traffic load.
+* In Adaptive RED, the `max_p` value is adjusted according to the traffic load.
 ## NLRED
 * Average queue size (avg) is calculated using an exponential weighted (w_q) moving average function.
    
