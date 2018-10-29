@@ -1,3 +1,6 @@
+### Problem
+In the conventional tail drop algorithm, a router or other network component buffers as many packets as it can, and simply drops the ones it cannot buffer. If buffers are constantly full, the network is congested. Tail drop distributes buffer space unfairly among traffic flows. Tail drop can also lead to TCP global synchronisation as all TCP connections "hold back" simultaneously, and then step forward simultaneously. Networks become under-utilised and flooded by turns. RED addresses these issues.
+
 ## RED
 * Average queue size (avg) is calculated using an exponential weighted (w_q) moving average function.
    
