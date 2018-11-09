@@ -13,4 +13,13 @@
 * Read RFC 7567 on Active Queue Management.
 * Studied the ns-3 code for NLRED.
 ### Week 5 (October 13-19, 2018)
+* Learned how to install FreeBSD on VMware Workstation from the handbook.
+* Installed FreeBSD 11.2 version on VMware.
+* Read about building custom kernels in FreeBSD.
 ### Week 6 (October 20-26, 2018)
+* Found where the red algorithm is implemented in FreeBSD.
+* Read about **pf.conf, ipfw, and altq** from FreeBSD man pages.
+### Week 7 (October 27- November 2, 2018)
+* Discussed with other groups about configuring FreeBSD kernel.
+* Modified the code of altq_red.c (sys/net/altq/altq_red.c) to implement the nlred algorithm.
+### Week 8 (November 3-9, 2018)
