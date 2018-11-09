@@ -18,7 +18,7 @@
 * Read about building custom kernels in FreeBSD.
 ### Week 6 (October 20-26, 2018)
 * Found where the red algorithm is implemented in FreeBSD.
-* Read about **pf.conf, ipfw, and altq** from FreeBSD man pages.
+* Read about **pf.conf, ipfw and altq** from FreeBSD man pages.
 ### Week 7 (October 27- November 2, 2018)
 * Discussed with other groups about configuring FreeBSD kernel.
 * Modified the code of **altq_red.c** (sys/net/altq/altq_red.c) to implement the nlred algorithm.
