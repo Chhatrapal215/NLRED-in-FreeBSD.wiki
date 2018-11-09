@@ -23,3 +23,8 @@
 * Discussed with other groups about configuring FreeBSD kernel.
 * Modified the code of **altq_red.c** (sys/net/altq/altq_red.c) to implement the nlred algorithm.
 ### Week 8 (November 3-9, 2018)
+* Found the lines where the changes are to be made
+* Made change in `probd` formula. `probd = (2 * (rp->red_thmax - rp->red_thmin)* rp->red_inv_pmax) << FP_SHIFT;` to
+  `probd = (2 * (rp->red_thmax - rp->red_thmin) * (rp->red_thmax - rp->red_thmin) * rp->red_inv_pmax) << FP_SHIFT;`
+* Made change in the formula `d = fp_probd - count * fp_len;` to `d = fp_probd - count * fp_len * fp_len;`
+* Made changes in the condition `if(arc4random() % d) < fp_len)` to `if(arc4random() % d) < (fp_len * fp_len))`
