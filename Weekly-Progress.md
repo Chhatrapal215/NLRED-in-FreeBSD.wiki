@@ -21,5 +21,5 @@
 * Read about **pf.conf, ipfw, and altq** from FreeBSD man pages.
 ### Week 7 (October 27- November 2, 2018)
 * Discussed with other groups about configuring FreeBSD kernel.
-* Modified the code of altq_red.c (sys/net/altq/altq_red.c) to implement the nlred algorithm.
+* Modified the code of **altq_red.c** (sys/net/altq/altq_red.c) to implement the nlred algorithm.
 ### Week 8 (November 3-9, 2018)
