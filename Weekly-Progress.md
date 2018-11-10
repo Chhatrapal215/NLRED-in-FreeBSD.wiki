@@ -31,4 +31,4 @@
 ### Week 9 (November 10-15, 2018)
 * Installed freeBSD in Virtual Box.
 * Built and Installed GENERIC kernel on freeBSD.
-* 
+ 
