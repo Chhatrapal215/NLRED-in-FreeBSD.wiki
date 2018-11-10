@@ -12,6 +12,9 @@
 ### Step 4 Changing the code
 * Find the file **altq_red.c** in directory `usr/src/net/altq/`
 * Make these following changes to implement NLRED:
-1. 
+1. `rp->red_probd = (2 * (rp->red_thmax - rp->red_thmin)* rp->red_inv_pmax) << FP_SHIFT;` to
+  `rp->red_probd = (2 * (rp->red_thmax - rp->red_thmin) * (rp->red_thmax - rp->red_thmin) * rp->red_inv_pmax) << FP_SHIFT;`   Line 310
+2. `d = fp_probd - count * fp_len;` to `d = fp_probd - count * fp_len * fp_len;`  Line 500
+3. `if(arc4random() % d) < fp_len)` to `if(arc4random() % d) < (fp_len * fp_len))` Line 514
 
 
