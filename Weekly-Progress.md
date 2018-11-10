@@ -28,3 +28,7 @@
   `probd = (2 * (rp->red_thmax - rp->red_thmin) * (rp->red_thmax - rp->red_thmin) * rp->red_inv_pmax) << FP_SHIFT;`
 * Made change in the formula `d = fp_probd - count * fp_len;` to `d = fp_probd - count * fp_len * fp_len;`
 * Made changes in the condition `if(arc4random() % d) < fp_len)` to `if(arc4random() % d) < (fp_len * fp_len))`
+### Week 9 (November 10-15, 2018)
+* Installed freeBSD in Virtual Box.
+* Built and Installed GENERIC kernel on freeBSD.
+* 
