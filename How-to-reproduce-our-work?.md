@@ -10,15 +10,7 @@ This need to modified to implement the Non Linear RED dropping algorithm.
 ### Step 2 Installing
 * Create new machine in Virtual Box using the FreeBSD iso file.
 * Follow this [Steps](https://www.freebsd.org/doc/handbook/bsdinstall.html) to install FreeBSD on Virtual Box.
-### Step 3 Building GENERIC Kernel
-* Change to this directory: 
-`cd /usr/src`
-* Compile the GENERIC kernel: 
-`make buildkernel KERNCONF=GENERIC`
-* Install the kernel: 
-`make installkernel KERNCONF=GENERIC`
-* Shutdown the system and reboot into the new kernel
-### Step 4 Changing the code
+### Step 3 Changing the code
 * Find the file **altq_red.c** in directory `usr/src/net/altq/`
 * Make these following changes to implement NLRED:
 1. `rp->red_probd = (2 * (rp->red_thmax - rp->red_thmin)* rp->red_inv_pmax) << FP_SHIFT;` to
@@ -30,7 +22,8 @@ This need to modified to implement the Non Linear RED dropping algorithm.
 
 4. `define  INV_P_MAX	10` to  `define  INV_P_MAX   6.67` since  _p_max(in nlred) = 1.5 * p_max(in red)_
 
-### Step 5 Building a Custom Kernel to support altq 
+### Step 4 Building a Custom Kernel that support altq 
+* We can't use the GENERIC KERNEL because it doesn't support altq packet filters, so we need to make a custom kernel and enable altq.
 * Create a custom kernel file called MYKERNEL in the /sys/amd64/conf directory with the following lines-
 
    `include GENERIC`
@@ -51,3 +44,4 @@ This need to modified to implement the Non Linear RED dropping algorithm.
 * Install the kernel: 
 `make installkernel KERNCONF=MYKERNEL `
 * Shutdown the system and reboot into the new kernel
+* NLRED is implemented in the FreeBSD.
